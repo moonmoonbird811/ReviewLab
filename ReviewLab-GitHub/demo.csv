@@ -1,0 +1,13 @@
+﻿product,stars,review,date,url,review_id
+模拟机型 A,1,Blank labels come out between orders.,2026-01-01,,demo00
+模拟机型 A,2,My USB cable was missing.,2026-01-02,,demo01
+模拟机型 A,3,Print looks pale at high speed.,2026-01-03,,demo02
+模拟机型 A,4,Works well after calibration.,2026-01-04,,demo03
+模拟机型 B,1,The driver installer freezes.,2026-01-05,,demo04
+模拟机型 B,2,Labels jam near the roller.,2026-01-06,,demo05
+模拟机型 B,3,The app crashes on startup.,2026-01-07,,demo06
+模拟机型 B,4,Text is sharp and easy to scan.,2026-01-08,,demo07
+模拟机型 C,1,The driver cannot detect my printer.,2026-01-09,,demo08
+模拟机型 C,2,I cannot print a full size label.,2026-01-10,,demo09
+模拟机型 C,3,Each print starts off center.,2026-01-11,,demo10
+模拟机型 C,4,Setup took several tries but now works.,2026-01-12,,demo11

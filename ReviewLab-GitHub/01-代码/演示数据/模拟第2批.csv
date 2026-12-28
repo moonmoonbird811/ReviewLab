@@ -1,0 +1,5 @@
+﻿product,stars,review,date,url,review_id
+演示 A,1,The printer stopped working.,2026-01-01,,example1
+演示 B,5,Sharp labels.,2026-01-01,,example2
+演示 B,2,Repeated paper jams.,2026-01-01,,example3
+演示 A,3,Bluetooth keeps disconnecting.,2026-01-02,,example4
